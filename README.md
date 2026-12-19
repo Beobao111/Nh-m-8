@@ -1,10 +1,10 @@
 # Nhóm 8: đề tài Internet ở Đông Nam Á
 ## 1.Tên thành viên-MSSV
   + Nguyễn Văn Bảo-0045571
-  + Lê Tạ Công Minh-
+  + Lê Tạ Công Minh-0045771
   + Trương Quân Việt-1252771
-  + Phạm Sơn Tùng-
-  + Bùi Anh Tuấn
+  + Phạm Sơn Tùng-1252671
+  + Bùi Anh Tuấn-1252371
 
 ## 2.Phân công công việc:
   + Nguyễn Văn Bảo:
