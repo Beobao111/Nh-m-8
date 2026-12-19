@@ -24,8 +24,20 @@
 - Phạm vi: 10 nước ASEAN, năm 2000-2024
 
 ## Cách chạy lại từ đầu
-1. `pip install requests pandas matplotlib`
-2. Chạy lần lượt `notebooks/01_lay_du_lieu.ipynb`, `02_lam_sach.ipynb`, `03_phan_tich.ipynb`
+1. Cài thư viện: `pip install pandas matplotlib`
+2. Chạy lần lượt trong thư mục `notebooks/`:
+   - `01_lay_du_lieu.ipynb`: kiểm tra dữ liệu gốc
+   - `02_lam_sach.ipynb`: làm sạch, lưu vào `data/clean/`
+   - `03_phan_tich.ipynb`: phân tích, vẽ biểu đồ vào `figures/`
+
+## Kết quả chính
+1. Philippines có tỷ lệ dùng Internet tăng nhanh nhất giai đoạn 2019-2023, từ 43.0% lên 77.9% (tăng 34.8 điểm phần trăm), tiếp theo là Thái Lan (22.9) và Indonesia (21.5).
+2. Mức Internet và mức đô thị hoá có tương quan khá mạnh (0.74), nhưng mức tăng của hai chỉ số gần như không liên quan (0.22).
+3. Hạn chế: tương quan không phải nhân quả; Myanmar bị loại ở câu 1 vì thiếu số liệu Internet từ 2021; Singapore đô thị hoá 100% nên mức tăng bằng 0; chỉ có 5 năm và 8 nước nên kết luận mang tính tham khảo; định nghĩa "đô thị" khác nhau giữa các nước.
+
+![Internet theo năm](figures/internet_theo_nam.png)
+![Mức tăng Internet](figures/muc_tang_internet.png)
+![Internet và đô thị hoá](figures/internet_vs_urban.png)
 
 ## Kết quả chính
 1. (nước tăng nhanh nhất và con số)
