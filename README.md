@@ -12,7 +12,7 @@
   + Trương Quân Việt: Truy xuất dữ liệu, kỹ sư dữ liệu
   + Phạm Sơn Tùng:Kiểm định, tài liệu
   + Bùi Anh Tuấn: Trực quan, kể chuyện
-
+Dùng Claude để tạo lập notebook và làm sạch dữ liệu, dùng gemini để hỗ trợ cách dùng github
 ## Câu hỏi
 1. Tỷ lệ dùng Internet tăng nhanh nhất ở nước nào?
 2. Mức tăng đó có liên quan đến đô thị hoá không?
