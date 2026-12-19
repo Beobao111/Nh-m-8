@@ -2,8 +2,8 @@
 ## 1.Tên thành viên-MSSV
   + Nguyễn Văn Bảo-0045571
   + Lê Tạ Công Minh-
-  + Trương Quân Việt-
-  + Phạm Sơn Tùng-1252771
+  + Trương Quân Việt-1252771
+  + Phạm Sơn Tùng-
   + Bùi Anh Tuấn
 
 ## 2.Phân công công việc:
