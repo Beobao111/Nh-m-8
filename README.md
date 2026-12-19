@@ -4,9 +4,11 @@
   + Lê Tạ Công Minh-
   + Trương Quân Việt-
   + Phạm Sơn Tùng-
+  + Bùi Anh Tuấn
 
 2.Phân công công việc:
   + Nguyễn Văn Bảo:
   + Lê Tạ Công Minh:
   + Trương Quân Việt:
   + Phạm Sơn Tùng:
+  + Bùi Anh Tuấn:
