@@ -3,7 +3,7 @@
   + Nguyễn Văn Bảo-0045571
   + Lê Tạ Công Minh-
   + Trương Quân Việt-
-  + Phạm Sơn Tùng-
+  + Phạm Sơn Tùng-1252771
   + Bùi Anh Tuấn
 
 ## 2.Phân công công việc:
