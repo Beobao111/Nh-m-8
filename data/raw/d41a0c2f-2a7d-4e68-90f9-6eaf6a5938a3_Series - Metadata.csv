@@ -1,0 +1,51 @@
+Series Name,Series Code,Time,Time Code,Viet Nam [VNM],Thailand [THA],Malaysia [MYS],Cambodia [KHM],Indonesia [IDN],Philippines [PHL],Lao PDR [LAO],Singapore [SGP],Myanmar [MMR]
+Individuals using the Internet (% of population),IT.NET.USER.ZS,2018,YR2018,69.8479286838,56.8174809301,81.2010486181,65,39.9046386386,44.09999847,36.27130127,88.1656360313,29.37899971
+Individuals using the Internet (% of population),IT.NET.USER.ZS,2019,YR2019,68.6615802057,66.6524194588,84.1871450078,52.3058782245,47.6906489788,43.026611868,47.03229904,88.9492526851,36.54050064
+Individuals using the Internet (% of population),IT.NET.USER.ZS,2020,YR2020,70.30000012,77.84374066,89.55501192,56.37590027,53.72649449,53.76490021,54,92.00434653,45.4477005
+Individuals using the Internet (% of population),IT.NET.USER.ZS,2021,YR2021,74.20999985,85.26956666,96.7514278,60.76269913,62.10447842,66.90779877,62,96.92468156,..
+Individuals using the Internet (% of population),IT.NET.USER.ZS,2022,YR2022,78.58999918,87.97724503,97.3986404,65.49079895,66.48461277,75.21114422,64.54000092,95.95386476,..
+Individuals using the Internet (% of population),IT.NET.USER.ZS,2023,YR2023,78.08,89.53525238,97.69272633,68.92549896,69.20836554,77.86699677,64.39800262,94.28518987,..
+Individuals using the Internet (% of population),IT.NET.USER.ZS,2024,YR2024,84.15,90.86718789,98.0206059,68.47530365,72.78075544,67.26300914,65.59269714,94.37757178,..
+Individuals using the Internet (% of population),IT.NET.USER.ZS,2025,YR2025,87.12,92.2589385,98.28006046,..,77.63236222,..,..,97.36776388,..
+Urban population (% of total population),SP.URB.TOTL.IN.ZS,2018,YR2018,33.9410227821412,54.5843734741211,74.5634625145296,37.6404336372742,55.0956840515137,53.2088897464754,35.2050070032013,100,29.993574050729
+Urban population (% of total population),SP.URB.TOTL.IN.ZS,2019,YR2019,34.6239134999511,55.9266166687012,74.8377707734042,39.5830241256026,55.7382049560547,53.7157859948017,35.9072880879451,100,30.0782436945232
+Urban population (% of total population),SP.URB.TOTL.IN.ZS,2020,YR2020,35.5706676299742,57.2358779907227,75.0511895575672,39.832658030922,56.2785287648768,54.1077719895977,36.6185033569111,100,30.1593049968842
+Urban population (% of total population),SP.URB.TOTL.IN.ZS,2021,YR2021,36.6540656426603,58.5087776184082,75.5088628191907,40.1091858128847,56.8761702464027,54.4504102510776,37.338778268357,100,30.2368812529698
+Urban population (% of total population),SP.URB.TOTL.IN.ZS,2022,YR2022,37.5478515625,59.742374420166,75.9741357073003,40.374616187368,57.4934704226599,54.7902343568327,38.0682382805397,100,30.311095757938
+Urban population (% of total population),SP.URB.TOTL.IN.ZS,2023,YR2023,38.1298904418945,60.9341926574707,76.4434752105739,40.6290788072508,58.1179353397878,55.1242716168851,38.8070088517156,100,30.3820718069466
+Urban population (% of total population),SP.URB.TOTL.IN.ZS,2024,YR2024,38.4900703430176,61.8689338391321,76.9170296648992,40.8727033252729,58.7509635387997,55.4520983215477,39.5552154401406,100,30.4499084074136
+Urban population (% of total population),SP.URB.TOTL.IN.ZS,2025,YR2025,38.8299160351294,62.7993377136296,77.3948812296229,41.10561939401,59.3929063969984,55.7732907605332,40.3129835040701,100,30.5836915476767
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+,,,,,,,,,,,,
+Data from database: World Development Indicators,,,,,,,,,,,,
+Last Updated: 12/16/2026,,,,,,,,,,,,
+Code,License Type,Indicator Name,Long definition,Source,Topic,Dataset,Unit of measure,Periodicity,Reference period,Aggregation method,Statistical concept and methodology,Development relevance,Limitations and exceptions,Other notes,License URL
+IT.NET.USER.ZS,CC BY-4.0,Individuals using the Internet (% of population),"Internet users are individuals who have used the Internet (from any location) in the last 3 months. The Internet can be used via a computer, mobile phone, personal digital assistant, games machine, digital TV etc.","World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/",Infrastructure: Communications,WB_WDI,% of population,Annual,1990-2025,Weighted average,"Methodology: The Internet is a world-wide public computer network. It provides access to a number of communication services including the World Wide Web and carries email, news, entertainment and data files, irrespective of the device used (not assumed to be only via a computer - it may also be by mobile phone, PDA, games machine, digital TV etc.). Access can be via a fixed or mobile network. For additional/latest information on sources and country notes, please also refer to: https://www.itu.int/en/ITU-D/Statistics/Pages/stat/default.aspx
+Statistical concept(s): The number of in-scope individuals using the Internet is calculated by aggregating the weighted responses. The proportion of individuals using the Internet is expressed as a percentage and is calculated by dividing the total number of in-scope individuals using the Internet by the total number of in-scope individuals, and then multiplying the result by 100.","The digital and information revolution has changed the way the world learns, communicates, does business, and treats illnesses. New information and communications technologies (ICT) offer vast opportunities for progress in all walks of life in all countries - opportunities for economic growth, improved health, better service delivery, learning through distance education, and social and cultural advances.
+
+Today's smartphones and tablets have computer power equivalent to that of yesterday's computers and provide a similar range of functions. Device convergence is thus rendering the conventional definition obsolete.
+
+Comparable statistics on access, use, quality, and affordability of ICT are needed to formulate growth-enabling policies for the sector and to monitor and evaluate the sector's impact on development. Although basic access data are available for many countries, in most developing countries little is known about who uses ICT; what they are used for (school, work, business, research, government); and how they affect people and businesses. The global Partnership on Measuring ICT for Development is helping to set standards, harmonize information and communications technology statistics, and build statistical capacity in developing countries. However, despite significant improvements in the developing world, the gap between the ICT haves and have-nots remains.","Operators have traditionally been the main source of telecommunications data, so information on subscriptions has been widely available for most countries. This gives a general idea of access, but a more precise measure is the penetration rate - the share of households with access to telecommunications. During the past few years more information on information and communication technology use has become available from household and business surveys. Also important are data on actual use of telecommunications services. Ideally, statistics on telecommunications (and other information and communications technologies) should be compiled for all three measures: subscriptions, access, and use. The quality of data varies among reporting countries as a result of differences in regulations covering data provision and availability.
+
+Discrepancies may also arise in cases where the end of a fiscal year differs from that used by ITU, which is the end of December of every year. A number of countries have fiscal years that end in March or June of every year.",Please cite the International Telecommunication Union for third-party use of these data.,https://datacatalog.worldbank.org/public-licenses#cc-by
+SP.URB.TOTL.IN.ZS,CC BY-4.0,Urban population (% of total population),Urban population refers to people living in urban areas as defined by national statistical offices. The data are collected and smoothed by United Nations Population Division.,"World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division",Environment: Density & urbanization,WB_WDI,Percentage,Annual,1960-2025,Weighted average,Methodology: Percentages urban are the numbers of persons residing in an area defined as ''urban'' per 100 total population.
+Statistical concept(s): Urban population refers to people living in urban areas as defined by national statistical offices. Particular caution should be used in interpreting the figures for percentage urban for different countries. Countries differ in the way they classify population as "urban" or "rural." The population of a city or metropolitan area depends on the boundaries chosen.,"Explosive growth of cities globally signifies the demographic transition from rural to urban, and is associated with shifts from an agriculture-based economy to mass industry, technology, and service.
+
+
+
+
+
+
+
+
+
+
+
+In principle, cities offer a more favorable setting for the resolution of social and environmental problems than rural areas. Cities generate jobs and income, and deliver education, health care and other services. Cities also present opportunities for social mobilization and women's empowerment.","Aggregation of urban and rural population may not add up to total population because of different country coverage.
+
+Most countries use an urban classification related to the size or characteristics of settlements. Some define urban areas based on the presence of certain infrastructure and services. And other countries designate urban areas based on administrative arrangements. Because of national differences in the characteristics that distinguish urban from rural areas, the distinction between urban and rural population is not amenable to a single definition that would be applicable to all countries.
+
+Estimates of the world's urban population would change significantly if China, India, and a few other populous nations were to change their definition of urban centers.
+
+Because the estimates of city and metropolitan area are based on national definitions of what constitutes a city or metropolitan area, cross-country comparisons should be made with caution.",,https://datacatalog.worldbank.org/public-licenses#cc-by
