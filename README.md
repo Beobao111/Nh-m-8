@@ -9,6 +9,6 @@
 2.Phân công công việc:
   + Nguyễn Văn Bảo:
   + Lê Tạ Công Minh:
-  + Trương Quân Việt:
+  + Trương Quân Việt:lấy nội dung
   + Phạm Sơn Tùng:
   + Bùi Anh Tuấn:
