@@ -7,11 +7,11 @@
   + Bùi Anh Tuấn-1252371
 
 ## 2.Phân công công việc:
-  + Nguyễn Văn Bảo:
-  + Lê Tạ Công Minh:
-  + Trương Quân Việt: 
-  + Phạm Sơn Tùng:
-  + Bùi Anh Tuấn:
+  + Nguyễn Văn Bảo: Điều phối, kỹ sư dữ liệu
+  + Lê Tạ Công Minh: Phân tích viên
+  + Trương Quân Việt: Truy xuất dữ liệu, kỹ sư dữ liệu
+  + Phạm Sơn Tùng:Kiểm định, tài liệu
+  + Bùi Anh Tuấn: Trực quan, kể chuyện
 
 ## Câu hỏi
 1. Tỷ lệ dùng Internet tăng nhanh nhất ở nước nào?
