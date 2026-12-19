@@ -12,7 +12,7 @@
   + Trương Quân Việt: Truy xuất dữ liệu, kỹ sư dữ liệu
   + Phạm Sơn Tùng:Kiểm định, tài liệu
   + Bùi Anh Tuấn: Trực quan, kể chuyện
-
+Hầu hêt code là dùng Claude để dựng khung và mô hình để lọc dữ liệu, và tạo lập notebook. Gemini hỗ trợ sử dụng github.
 ## Câu hỏi
 1. Tỷ lệ dùng Internet tăng nhanh nhất ở nước nào?
 2. Mức tăng đó có liên quan đến đô thị hoá không?
